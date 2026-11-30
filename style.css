@@ -654,6 +654,18 @@ small{
         margin-bottom: 4px;
     }
 
+    .title .header-catch {
+        /* 最小7px 〜 画面幅の2.3vw 〜 最大13px の間で自動可変 */
+        font-size: clamp(7px, 2.3vw, 13px);
+        white-space: nowrap; /* 絶対に改行させない */
+        margin-bottom: 4px;
+    }
+
+    /* 親要素の最小幅制限を解除してスマホ幅に収める */
+    .title {
+        min-width: 0;
+    }
+
     .logo{
         width: 45px;
     }
